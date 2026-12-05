@@ -65,7 +65,10 @@
 44. "I’ve always felt that one of the marks of a great leader is whether they can build something that can manage without them." (2026)
 45. "While I can’t deny the schadenfreude of seeing Meta’s agent sue Meta, the article also highlights a rather more disturbing broader consequence." (2026)
 46. "I don’t have any worthwhile insight here, but I am struck when he is compared in this way to Steve Jobs." (2026)
+47. "Regular readers of mine will know that I don’t like videos, so rarely have them in these fragments." (2026)
+48. "It’s thus catnip for me, my favorite part of software development is exactly this kind of domain modeling" (2026)
+49. "LLM isn’t quite the babel fish yet, but it’s getting closer" (2026)
 
 ### Spoken (first-party transcripts)
-47. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
-48. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."
+50. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
+51. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."
