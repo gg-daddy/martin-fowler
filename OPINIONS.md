@@ -25,6 +25,8 @@ Code quality still matters with agents. An experiment showing healthy code is ch
 
 Harnesses should fit the context: "I’m hearing increasing chatter about how teams shouldn’t look to reuse harnesses from general sources, such as downloading a bunch of skills. Instead they should craft a harness to suit their particular circumstances. Although a middle ground may come from thinking of harness templates." Pinning down a precise vocabulary with an LLM is "a great example of Ubiquitous Language in action", and "my favorite part of software development is exactly this kind of domain modeling". Heavy commenting by an agent can be "a deodorant hiding some genuine pong." (Dec 2026) **RECENT**
 
+Old names don't transfer cleanly to new practices. On today's talk of a "software factory": "The term as used then seems to have little in common to how it's being used now." (Dec 2026)
+
 ## Refactoring and evolutionary design
 Refactoring is "a sequence of small things" that lets you make a big change, and it's a skill programmers need to keep. I wrote a book to teach it in 1999 and rewrote it two decades later, moving the examples to JavaScript, because "the first edition was really starting to show its age." "I think the 2nd edition of Refactoring is an improvement, but I expect most people to be disappointed. In the end, however, that initial reaction isn't the point." Crossing what I called Refactoring's Rubicon was about tool support: once tools could reliably do the mechanics, refactoring stopped being an axe and became a chainsaw.
 
