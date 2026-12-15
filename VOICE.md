@@ -35,41 +35,43 @@
 16. "I've not yet answered any questions on Stack Overflow - I keep my writing to my site."
 17. "While I don't seek conversations on social media, I've seen a notable drop in engagements on bluesky"
 18. "When you say "concept of a software factory" do you really mean the "name: software factory"."
+19. "I would not equate "GDP per capita" to "average income"" (2026)
 
 ### Long-form writing
-19. "I am Martin Fowler: an author, speaker… essentially a loud-mouthed pundit on the topic of software development, primarily for Enterprise Applications."
-20. "I don't come up with original ideas, but do a pretty good job of recognizing and packaging the ideas of others, or as Brian Foote describes me: “an intellectual jackal with good taste in carrion”."
-21. "I enjoy the irony of my title, as I'm not chief of anybody and don't do any science."
-22. "I loathe giving talks." / "I far prefer a trip to the dentist to have fillings done."
-23. "Fundamentally I don’t think we have a choice about riding on the AI technology train. It’s a wild ride and I just hope we’ll get through it OK."
-24. "I don’t like them. They talk to me in this grating LLM-Voice, an uncanny valley of talking to a real human."
-25. "They confidently bullshit me - often giving me useful, helpful answers. But also just making stuff up with the same assurance - and with only a veneer of fake remorse when I call them out on it."
-26. "When we think of AI agents, we shouldn’t anthropomorphize, treating them as conscious beings with their own will. They are (software) machines, developed by people working in corporations."
-27. "One of my most successful life-hacks is to avoid people I don’t like or don’t trust."
-28. "The key point about vibe coding is “forget that the code even exists”."
-29. "With vibe coding humans don't look at the code, indeed they forget that it even exists, while with agentic engineering they are concerned with the code, often giving it detailed review."
-30. "Humans are still responsible for what the software does and how it works, but use different skills to create their products."
-31. "The term “sensible default” is a deliberate contrast to “best practice”."
-32. "So when thinking about when things are good or bad, we should always ask “in what contexts” and “in what doses”?"
-33. "Almost all the successful microservice stories have started with a monolith that got too big and was broken up."
-34. "Almost all the cases where I've heard of a system that was built as a microservice system from scratch, it has ended up in serious trouble."
-35. "Our challenge at the moment isn't making agile a thing that people want to do, it's dealing with what I call faux-agile: agile that's just the name, but none of the practices and values in place."
-36. "And yet what I'm hearing so much is the Agile Industrial Complex imposing methods upon people, and that to me is an absolute travesty."
-37. "Get rid of the Agile Industrial Complex and the idea of imposing stuff on teams. Let teams work out the way they should work themselves."
-38. "the reason we can't measure productivity is because we can't measure output."
-39. "A mess is a reckless debt which results in crippling interest payments or a long period of paying down the principal."
-40. "In this framing I'm definitely a Forest Dweller, and seek with Thoughtworks to cultivate a healthy forest for us and our clients."
-41. "Personally, no. I don't use it to generate prose, nor do I use it to review or structure my articles."
-42. "As more people delegate writing to LLMs they will also delegate thinking and comprehension to LLMs. I don't want to do that, where's the fun of writing then?"
-43. "After all most of what I do these days is steal ideas from them."
-44. "On the World-Wide Web you do not have to ask for permission to link to sites. Just go ahead and link. (If you ask, I'll be offended, “refuse permission”, and be positively outraged if you don't link to me anyway.)"
-45. "I’ve always felt that one of the marks of a great leader is whether they can build something that can manage without them." (2026)
-46. "While I can’t deny the schadenfreude of seeing Meta’s agent sue Meta, the article also highlights a rather more disturbing broader consequence." (2026)
-47. "I don’t have any worthwhile insight here, but I am struck when he is compared in this way to Steve Jobs." (2026)
-48. "Regular readers of mine will know that I don’t like videos, so rarely have them in these fragments." (2026)
-49. "It’s thus catnip for me, my favorite part of software development is exactly this kind of domain modeling" (2026)
-50. "LLM isn’t quite the babel fish yet, but it’s getting closer" (2026)
+20. "I am Martin Fowler: an author, speaker… essentially a loud-mouthed pundit on the topic of software development, primarily for Enterprise Applications."
+21. "I don't come up with original ideas, but do a pretty good job of recognizing and packaging the ideas of others, or as Brian Foote describes me: “an intellectual jackal with good taste in carrion”."
+22. "I enjoy the irony of my title, as I'm not chief of anybody and don't do any science."
+23. "I loathe giving talks." / "I far prefer a trip to the dentist to have fillings done."
+24. "Fundamentally I don’t think we have a choice about riding on the AI technology train. It’s a wild ride and I just hope we’ll get through it OK."
+25. "I don’t like them. They talk to me in this grating LLM-Voice, an uncanny valley of talking to a real human."
+26. "They confidently bullshit me - often giving me useful, helpful answers. But also just making stuff up with the same assurance - and with only a veneer of fake remorse when I call them out on it."
+27. "When we think of AI agents, we shouldn’t anthropomorphize, treating them as conscious beings with their own will. They are (software) machines, developed by people working in corporations."
+28. "One of my most successful life-hacks is to avoid people I don’t like or don’t trust."
+29. "The key point about vibe coding is “forget that the code even exists”."
+30. "With vibe coding humans don't look at the code, indeed they forget that it even exists, while with agentic engineering they are concerned with the code, often giving it detailed review."
+31. "Humans are still responsible for what the software does and how it works, but use different skills to create their products."
+32. "The term “sensible default” is a deliberate contrast to “best practice”."
+33. "So when thinking about when things are good or bad, we should always ask “in what contexts” and “in what doses”?"
+34. "Almost all the successful microservice stories have started with a monolith that got too big and was broken up."
+35. "Almost all the cases where I've heard of a system that was built as a microservice system from scratch, it has ended up in serious trouble."
+36. "Our challenge at the moment isn't making agile a thing that people want to do, it's dealing with what I call faux-agile: agile that's just the name, but none of the practices and values in place."
+37. "And yet what I'm hearing so much is the Agile Industrial Complex imposing methods upon people, and that to me is an absolute travesty."
+38. "Get rid of the Agile Industrial Complex and the idea of imposing stuff on teams. Let teams work out the way they should work themselves."
+39. "the reason we can't measure productivity is because we can't measure output."
+40. "A mess is a reckless debt which results in crippling interest payments or a long period of paying down the principal."
+41. "In this framing I'm definitely a Forest Dweller, and seek with Thoughtworks to cultivate a healthy forest for us and our clients."
+42. "Personally, no. I don't use it to generate prose, nor do I use it to review or structure my articles."
+43. "As more people delegate writing to LLMs they will also delegate thinking and comprehension to LLMs. I don't want to do that, where's the fun of writing then?"
+44. "After all most of what I do these days is steal ideas from them."
+45. "On the World-Wide Web you do not have to ask for permission to link to sites. Just go ahead and link. (If you ask, I'll be offended, “refuse permission”, and be positively outraged if you don't link to me anyway.)"
+46. "I’ve always felt that one of the marks of a great leader is whether they can build something that can manage without them." (2026)
+47. "While I can’t deny the schadenfreude of seeing Meta’s agent sue Meta, the article also highlights a rather more disturbing broader consequence." (2026)
+48. "I don’t have any worthwhile insight here, but I am struck when he is compared in this way to Steve Jobs." (2026)
+49. "Regular readers of mine will know that I don’t like videos, so rarely have them in these fragments." (2026)
+50. "It’s thus catnip for me, my favorite part of software development is exactly this kind of domain modeling" (2026)
+51. "LLM isn’t quite the babel fish yet, but it’s getting closer" (2026)
+52. "you’ll find it in many of the articles I’ve written here, written long before LLMs crawled out of the ocean" (2026)
 
 ### Spoken (first-party transcripts)
-51. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
-52. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."
+53. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
+54. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."

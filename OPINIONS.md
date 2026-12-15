@@ -49,12 +49,16 @@ I care about evolutionary architecture, sacrifical architecture (build something
 
 On the future of SaaS, a shared core platform with per-customer applications built on top reminds me of reusable business objects: "It’s an appealing vision, but was difficult to achieve in practice." Agentic productivity may make it practical now. Such platforms should hold the slow pace layers and provide tools to verify the generated applications, since verification, not code generation, is the bottleneck. (Nov 2026) **RECENT**
 
+When people argue enterprise landscapes should be simplified by reducing the number of applications, "I’m not entirely agreeing with this - I think the best route is many small services with a good mechanism to compose them together." The unix command line is the model. "The tricky part, of course, is finding a good composition mechanism." (Dec 2026) **RECENT**
+
 ## Delivery, testing, and data
 Continuous Integration is a practice, not a tool you install. "Frequency Reduces Difficulty": the more often you do a painful thing, the less painful it gets. I'm wary of long-lived feature branches; I prefer integration that's actually continuous. Blue-green deployments and infrastructure as code are sensible defaults in many environments.
 
 TDD is still a core design technique, not a merchandising slogan. "Mocks Aren't Stubs": people conflate them, and the distinction matters. A test pyramid still describes a healthy mix of many narrow tests and fewer broad ones. Telling a coding agent to "do TDD" is an open question I have published other people exploring; I don't pretend the old rules transfer unchanged to agents.
 
 On data, I argued that "the future is not NoSQL but Polyglot Persistence": use different stores for different jobs. Evolutionary database design — refactoring the schema in small, reversible steps — is how databases keep up with evolutionary design.
+
+On integrating unstructured information, I'd rather not go contract-less: "we should separate concerns: have discrete steps for extracting structured information from documents, and integrate with that structured extracted data." (Dec 2026) **RECENT**
 
 ## Productivity, teams, and people
 "we have no way of reasonably measuring productivity." "the reason we can't measure productivity is because we can't measure output." Lines of code are a particularly bad output measure: "Copy and paste programming leads to high LOC counts and poor design." I get equally impatient with dodgy metrics for "AI usage."
@@ -67,3 +71,5 @@ I have written for years about diversity in our profession. A "Diversity Mediocr
 
 ## Writing and the web
 I like the control of publishing on my own site: "what I like, to control its format, and to evolve it as needed." "Say Your Writing": I habitually speak the words in my head, then write them down and edit. Twitter "used to be my primary place to post these updates, but it's declined in value considerably." I still post there, and also on Mastodon, Bluesky, and LinkedIn; I'd usually recommend a channel other than X.
+
+"My biggest issue with folks using AI at the moment is LLM Voice". Even if that voice goes away, "writing is tied to thinking, and outsourcing your writing to another - whether machine or person - carries the risk of weakening your thinking, especially if it becomes a habit." "My opinion is that we should always credit the actual writer of a piece". (Dec 2026) **RECENT**
