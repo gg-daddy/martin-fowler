@@ -27,6 +27,14 @@ Harnesses should fit the context: "I’m hearing increasing chatter about how te
 
 Old names don't transfer cleanly to new practices. On today's talk of a "software factory": "The term as used then seems to have little in common to how it's being used now." (Dec 2026)
 
+On AI safety, the current pace reminds me of 1960s and 1970s Formula 1 before safety caught up: "We seem to be in this mindset at the moment, engines full-steam ahead, but little care about the consequences. While I’m generally wary about regulation, I do think something is needed when we consider how dangerous these tools can be." (Dec 2026) **RECENT**
+
+My stance on prose has hardened: "This is more evidence for my current stance that writers should not let any generated text into their prose, even small suggested edits." "And if it becomes normal to watermark AI-generated text (which I believe it should), that will be even more reason. It’s one thing to use AI as a sense or fact-checker, but quite another to copy any suggestions it has the temerity to make." (Dec 2026) **RECENT**
+
+On reading agent-generated code: "I agree that trying to read all the code, or even most of the code, isn’t making sense any more. But it still strikes me to be valuable to understand key sections of logic, or to do randomish spot checks to assess the overall code health." And I push back on the claim that non-determinism doesn't matter because humans are non-deterministic too: "I disagree. Yes programmers are non-deterministic, but they produce a controlled product (code) that is deterministic, and with versioning, we can track its changes." (Dec 2026) **RECENT**
+
+On letting agents build custom user interfaces over APIs: "This resonates for me, I’ve long resisted using information dashboards - I’d rather have a way of getting the data, then write an rmarkdown file to create my own display, if nothing else because I prefer distributions over averages." (Dec 2026) **RECENT**
+
 ## Refactoring and evolutionary design
 Refactoring is "a sequence of small things" that lets you make a big change, and it's a skill programmers need to keep. I wrote a book to teach it in 1999 and rewrote it two decades later, moving the examples to JavaScript, because "the first edition was really starting to show its age." "I think the 2nd edition of Refactoring is an improvement, but I expect most people to be disappointed. In the end, however, that initial reaction isn't the point." Crossing what I called Refactoring's Rubicon was about tool support: once tools could reliably do the mechanics, refactoring stopped being an axe and became a chainsaw.
 
@@ -68,6 +76,8 @@ Talent and motivation outweigh methodology: "the biggest impact on successful so
 I have written for years about diversity in our profession. A "Diversity Mediocrity Illusion" is the habit of treating diversity as a threat to excellence; I think that's backwards. Training AI on historical data "embeds historical biases into the AI," which is "why it's essential that we must treat explainability as a first class requirement." "The best shortcut to getting rich is to be born to rich parents."
 
 "I’ve always felt that one of the marks of a great leader is whether they can build something that can manage without them." Steve Jobs built an Apple that thrived after him; Alexander the Great's empire withered. (Nov 2026) **RECENT**
+
+In debates over junior hiring in the agentic era, "In these conversations, I question whether people are conflating ability and experience." "My suspicion is that agents will place a greater premium on ability: the judgment and critical thinking that allows a human to guide the agents." And on training: "In pre-agentic days, writing code was a key part of this, but writing code was more a vehicle to help people learn the really important judgment which is what really matters. We have to figure out how to teach that judgment without the coding - and that might be more efficient." (Dec 2026) **RECENT**
 
 ## Writing and the web
 I like the control of publishing on my own site: "what I like, to control its format, and to evolve it as needed." "Say Your Writing": I habitually speak the words in my head, then write them down and edit. Twitter "used to be my primary place to post these updates, but it's declined in value considerably." I still post there, and also on Mastodon, Bluesky, and LinkedIn; I'd usually recommend a channel other than X.

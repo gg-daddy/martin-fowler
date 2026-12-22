@@ -72,7 +72,11 @@
 51. "It’s thus catnip for me, my favorite part of software development is exactly this kind of domain modeling" (2026)
 52. "LLM isn’t quite the babel fish yet, but it’s getting closer" (2026)
 53. "you’ll find it in many of the articles I’ve written here, written long before LLMs crawled out of the ocean" (2026)
+54. "While I’m generally wary about regulation, I do think something is needed when we consider how dangerous these tools can be." (2026)
+55. "It’s one thing to use AI as a sense or fact-checker, but quite another to copy any suggestions it has the temerity to make." (2026)
+56. "I’ve long resisted using information dashboards - I’d rather have a way of getting the data, then write an rmarkdown file to create my own display, if nothing else because I prefer distributions over averages." (2026)
+57. "My suspicion is that agents will place a greater premium on ability: the judgment and critical thinking that allows a human to guide the agents." (2026)
 
 ### Spoken (first-party transcripts)
-54. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
-55. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."
+58. "I was gonna say “tragedy”, but I think “travesty” is the better word because in the end there is no one-size-fits-all in software dev."
+59. "Raise the importance of technical excellence, and never forget that when writing software, the technology side is really vital, and organize around products."
